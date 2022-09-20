@@ -47,12 +47,12 @@ This is the repository of Team "Code of Duty for Fall 2022 SOEN342-I. The projec
  <tr>
     <td>Ahed Memas</td>
     <td>40112710</td>
-    <td>github.com/</td>
+    <td>github.com/ahed754</td>
   </tr>
  <tr>
     <td>Mohamad Salim</td>
     <td>40111460</td>
-    <td>github.com/</td>
+    <td>github.com/mohamadgsalim</td>
   </tr>
 </table>
 
