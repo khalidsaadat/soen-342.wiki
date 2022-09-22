@@ -2,7 +2,9 @@
 
 **Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat, Ayeshah Rehman, Marc Eid, Ahed Memas, Mohamad Salim, Roger Sioufi, Muhammad Mubashir.
 
-**Main Purpose:** .......
+**Main Purpose:** 
+Understand the project and discuss what is expected from us.
+The work was speerated over everyone. 
 
 **Meeting Notes:**
 * .....
