@@ -7,7 +7,7 @@ Understand the project and discuss what is expected from us.
 The work was speerated over everyone. 
 
 **Meeting Notes:**
-* .....
+* According to the TA, we have to compare features of the existing products
 * ....
 
 
