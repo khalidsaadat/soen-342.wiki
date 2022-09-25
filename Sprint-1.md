@@ -1,15 +1,15 @@
-## **Meeting 1 - September 20th, 2022 @ 7:00pm 45 minutes - Sprint 1**
+## **Meeting 1 - September 20th, 2022 @ 7:30pm 1 hour - Sprint 1**
 
 **Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat, Ayeshah Rehman, Marc Eid, Ahed Memas, Mohamad Salim, Roger Sioufi, Muhammad Mubashir.
 
 **Main Purpose:** 
-Understand the project and discuss what is expected from us.
-separate work over everyone. 
+ Searching for 3 existing system-as-is. Assigning members tasks and brainstorming additional features.
 
 **Meeting Notes:**
-* need to ask the TA about section 1 and what exactly we need to compare. 
-      A: According to the TA, we have to compare features of the existing products + our product
-* need to pick a name for our product.
+* creating GitHub repository and creating google docs for phase-I documentation.
+* questions to ask TA ( how many additional features do we need?) 
+* tasks division.
+* setting a weekly meeting time.
 
 
 
