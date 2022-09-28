@@ -1,6 +1,6 @@
 ## **Welcome to the Soen342 wiki! (Team: Code of Duty)**
 
-This is the repository of Team "Code of Duty for Fall 2022 SOEN342-I. The project involves making......
+This is the repository of Team "Code of Duty" for Fall 2022 SOEN342-I. The project involves developing an E-Academy Web platform system that aims to add more useful features based on existing systems in the software market to make all involved users' lives easier.
 <h2>TEAM MEMBERS</h2>
 
 <table>
