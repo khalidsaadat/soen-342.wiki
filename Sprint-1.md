@@ -28,8 +28,28 @@
 **Meeting Notes:**
 * Elaborating on the content written in Google Docs for Phase-I documentation.
 * Checking the ongoing work progress and where things are heading.
-* Setting a soft deadline on Thursday, September 29th to allow some time for reformatting, proofing and refining before the actual deadline.
-* Setting a meeting on Thursday, September 29th as well to discuss what is left to do; meeting time to be set later on.
+* Setting a soft deadline on Friday, September 30th to allow some time for reformatting, proofing and refining before the actual deadline.
+* Setting a meeting on Friday, September 30th at 4:00pm as well to discuss what is left to do.
+* Updating Sprint 1 Excel sheet.
+
+
+
+**Sprint 1 Excel Sheet:** https://docs.google.com/spreadsheets/d/1bk_O8dB0_SPetPfcw9snI71-dVPNpWV1gDB35CvBnwc/edit#gid=0
+
+
+
+
+## **Meeting 3 - September 30th, 2022 @ 4:00pm 20 minutes - Sprint 1**
+
+**Attendees:** Shabia Saeed, Anum Siddiqui, Khalid Sadat, Ayeshah Rehman, Marc Eid, Ahed Memas, Mohamad Salim, Roger Sioufi, Muhammad Mubashir.
+
+**Main Purpose:** 
+ Making sure everything is on track & proofreading the content of the documentation.
+
+**Meeting Notes:**
+* Adding what is missing in the documentation.
+* Checking the ongoing work progress and where things are heading.
+* Setting a short meeting on Saturday, October 1st to finalize the documentation work and to prepare for submission before the deadline.
 * Updating Sprint 1 Excel sheet.
 
 
